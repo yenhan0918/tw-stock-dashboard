@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>成果展館</title>
+<meta name="apple-mobile-web-app-title" content="成果展館">
+<meta name="theme-color" content="#0b5f6a">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="apple-touch-icon.png">
+<script>
+// 主畫面圖示存下的網址帶有 ?go，開啟時直接轉到展館；第一次用 Safari 開啟則停在這頁，方便加入主畫面
+const HALL = 'https://claude.ai/artifact/MKqWkPYoJSaEKeRsKg3tcr';
+if (new URLSearchParams(location.search).has('go')) location.replace(HALL);
+else history.replaceState(null, '', '?go');
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:20px;padding:32px 24px;background:#0b5f6a;color:#ffffff;font:17px/1.65 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+img{width:148px;height:148px;border-radius:33px;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+h1{margin:0;font-size:32px;line-height:1.2;text-align:center}
+ol{margin:0;padding-left:1.4em;max-width:21em}
+li+li{margin-top:6px}
+a{display:block;padding:14px 32px;border-radius:14px;background:#ffffff;color:#0b5f6a;font-weight:700;text-decoration:none}
+a:focus-visible{outline:3px solid #ffffff;outline-offset:3px}
+</style>
+</head>
+<body>
+<img src="apple-touch-icon.png" alt="">
+<h1>成果展館</h1>
+<ol>
+<li>按 Safari 的「分享」</li>
+<li>選「加入主畫面」</li>
+<li>關掉「以網頁 App 開啟」，再按「加入」</li>
+</ol>
+<a href="https://claude.ai/artifact/MKqWkPYoJSaEKeRsKg3tcr">直接進入展館</a>
+</body>
+</html>
